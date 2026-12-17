@@ -415,4 +415,13 @@ address {
         font-size: 36px;
     }
 
+    .hero, .duo {
+        flex-direction: column;
+    }
+
+    .duo figure {
+        flex-basis: auto;
+        width: 60%;
+    }
+
 }
